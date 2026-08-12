@@ -1,0 +1,1364 @@
+{
+  "lists": [
+    {
+      "url": "https://letterboxd.com/official/list/2012-highest-rated-animated-films/",
+      "name": "2012 Highest Rated Animated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2012-highest-rated-documentary-films/",
+      "name": "2012 Highest Rated Documentary Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2012-highest-rated-horror-films/",
+      "name": "2012 Highest Rated Horror Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2012-highest-rated-sci-fi-films/",
+      "name": "2012 Highest Rated Sci-Fi Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2013-highest-rated-action-films/",
+      "name": "2013 Highest Rated Action Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2013-highest-rated-animated-films/",
+      "name": "2013 Highest Rated Animated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2013-highest-rated-documentary-films/",
+      "name": "2013 Highest Rated Documentary Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2013-highest-rated-horror-films/",
+      "name": "2013 Highest Rated Horror Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2013-highest-rated-sci-fi-films/",
+      "name": "2013 Highest Rated Sci-Fi Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2014-highest-rated-action-films/",
+      "name": "2014 Highest Rated Action Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2014-highest-rated-animated-films/",
+      "name": "2014 Highest Rated Animated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2014-highest-rated-documentary-films/",
+      "name": "2014 Highest Rated Documentary Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2014-highest-rated-horror-films/",
+      "name": "2014 Highest Rated Horror Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2014-highest-rated-sci-fi-films/",
+      "name": "2014 Highest Rated Sci-Fi Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2015-highest-rated-action-films/",
+      "name": "2015 Highest Rated Action Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2015-highest-rated-animated-films/",
+      "name": "2015 Highest Rated Animated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2015-highest-rated-documentary-films/",
+      "name": "2015 Highest Rated Documentary Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2015-highest-rated-dramatic-films/",
+      "name": "2015 Highest Rated Dramatic Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2015-highest-rated-films-by-women-directors/",
+      "name": "2015 Highest Rated Films by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2015-highest-rated-horror-films/",
+      "name": "2015 Highest Rated Horror Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2015-highest-rated-sci-fi-films/",
+      "name": "2015 Highest Rated Sci-Fi Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2016-highest-rated-action-films/",
+      "name": "2016 Highest Rated Action Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2016-highest-rated-animated-films/",
+      "name": "2016 Highest Rated Animated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2016-highest-rated-documentary-films/",
+      "name": "2016 Highest Rated Documentary Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2016-highest-rated-films-by-women-directors/",
+      "name": "2016 Highest Rated Films by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2016-highest-rated-horror-films/",
+      "name": "2016 Highest Rated Horror Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2016-highest-rated-sci-fi-films/",
+      "name": "2016 Highest Rated Sci-Fi Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2017-highest-rated-action-films/",
+      "name": "2017 Highest Rated Action Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2017-highest-rated-animated-films/",
+      "name": "2017 Highest Rated Animated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2017-highest-rated-documentary-films/",
+      "name": "2017 Highest Rated Documentary Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2017-highest-rated-films-by-women-directors/",
+      "name": "2017 Highest Rated Films by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2017-highest-rated-horror-films/",
+      "name": "2017 Highest Rated Horror Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2017-highest-rated-sci-fi-films/",
+      "name": "2017 Highest Rated Sci-Fi Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2018-highest-rated-action-films/",
+      "name": "2018 Highest Rated Action Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2018-highest-rated-animated-films/",
+      "name": "2018 Highest Rated Animated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2018-highest-rated-documentary-films/",
+      "name": "2018 Highest Rated Documentary Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2018-highest-rated-dramatic-films/",
+      "name": "2018 Highest Rated Dramatic Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2018-highest-rated-films-by-women-directors/",
+      "name": "2018 Highest Rated Films by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2018-highest-rated-horror-films/",
+      "name": "2018 Highest Rated Horror Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2018-highest-rated-sci-fi-films/",
+      "name": "2018 Highest Rated Sci-Fi Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2019-highest-rated-action-films/",
+      "name": "2019 Highest Rated Action Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2019-highest-rated-animated-films/",
+      "name": "2019 Highest Rated Animated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2019-highest-rated-documentary-films/",
+      "name": "2019 Highest Rated Documentary Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2019-highest-rated-dramatic-films/",
+      "name": "2019 Highest Rated Dramatic Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2019-highest-rated-films-by-women-directors/",
+      "name": "2019 Highest Rated Films by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2019-highest-rated-horror-films/",
+      "name": "2019 Highest Rated Horror Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2019-highest-rated-international-films/",
+      "name": "2019 Highest Rated International Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2019-highest-rated-sci-fi-films/",
+      "name": "2019 Highest Rated Sci-Fi Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2020-highest-rated-action-films/",
+      "name": "2020 Highest Rated Action Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2020-highest-rated-animated-films/",
+      "name": "2020 Highest Rated Animated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2020-highest-rated-comedy-films/",
+      "name": "2020 Highest Rated Comedy Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2020-highest-rated-crime-films/",
+      "name": "2020 Highest Rated Crime Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2020-highest-rated-directorial-debuts/",
+      "name": "2020 Highest Rated Directorial Debuts",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2020-highest-rated-documentaries-by-women/",
+      "name": "2020 Highest Rated Documentaries by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2020-highest-rated-documentary-films/",
+      "name": "2020 Highest Rated Documentary Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2020-highest-rated-dramatic-films/",
+      "name": "2020 Highest Rated Dramatic Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2020-highest-rated-films-by-bipoc-directors/",
+      "name": "2020 Highest Rated Films by BIPOC Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2020-highest-rated-films-by-women-directors/",
+      "name": "2020 Highest Rated Films by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2020-highest-rated-horror-films/",
+      "name": "2020 Highest Rated Horror Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2020-highest-rated-international-films/",
+      "name": "2020 Highest Rated International Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2020-highest-rated-romance-films/",
+      "name": "2020 Highest Rated Romance Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2020-highest-rated-sci-fi-films/",
+      "name": "2020 Highest Rated Sci-Fi Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2021-highest-rated-action-adventure-films/",
+      "name": "2021 Highest Rated Action & Adventure Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2021-highest-rated-animated-films/",
+      "name": "2021 Highest Rated Animated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2021-highest-rated-comedy-films/",
+      "name": "2021 Highest Rated Comedy Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2021-highest-rated-crime-films/",
+      "name": "2021 Highest Rated Crime Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2021-highest-rated-directorial-debuts/",
+      "name": "2021 Highest Rated Directorial Debuts",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2021-highest-rated-documentaries-by-women/",
+      "name": "2021 Highest Rated Documentaries by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2021-highest-rated-documentary-films/",
+      "name": "2021 Highest Rated Documentary Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2021-highest-rated-dramatic-films/",
+      "name": "2021 Highest Rated Dramatic Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2021-highest-rated-films-by-bipoc-directors/",
+      "name": "2021 Highest Rated Films by BIPOC Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2021-highest-rated-films-by-women-directors/",
+      "name": "2021 Highest Rated Films by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2021-highest-rated-horror-films/",
+      "name": "2021 Highest Rated Horror Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2021-highest-rated-international-films/",
+      "name": "2021 Highest Rated International Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2021-highest-rated-musical-films/",
+      "name": "2021 Highest Rated Musical Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2021-highest-rated-romance-films/",
+      "name": "2021 Highest Rated Romance Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2021-highest-rated-sci-fi-films/",
+      "name": "2021 Highest Rated Sci-Fi Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2022-highest-rated-action-adventure-films/",
+      "name": "2022 Highest Rated Action & Adventure Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2022-highest-rated-animated-films/",
+      "name": "2022 Highest Rated Animated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2022-highest-rated-comedy-films/",
+      "name": "2022 Highest Rated Comedy Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2022-highest-rated-documentaries-by-women/",
+      "name": "2022 Highest Rated Documentaries by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2022-highest-rated-documentary-films/",
+      "name": "2022 Highest Rated Documentary Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2022-highest-rated-dramatic-films/",
+      "name": "2022 Highest Rated Dramatic Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2022-highest-rated-films-by-women-directors/",
+      "name": "2022 Highest Rated Films by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2022-highest-rated-horror-films/",
+      "name": "2022 Highest Rated Horror Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2022-highest-rated-international-films/",
+      "name": "2022 Highest Rated International Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2022-highest-rated-mystery-films/",
+      "name": "2022 Highest Rated Mystery Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2022-highest-rated-narrative-directorial/",
+      "name": "2022 Highest Rated Narrative Directorial Debuts",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2022-highest-rated-romance-films/",
+      "name": "2022 Highest Rated Romance Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2022-highest-rated-sci-fi-films/",
+      "name": "2022 Highest Rated Sci-Fi Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2023-highest-rated-action-adventure-films/",
+      "name": "2023 Highest Rated Action / Adventure Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2023-highest-rated-animated-films/",
+      "name": "2023 Highest Rated Animated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2023-highest-rated-comedy-films/",
+      "name": "2023 Highest Rated Comedy Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2023-highest-rated-concert-films/",
+      "name": "2023 Highest Rated Concert Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2023-highest-rated-documentaries-by-women/",
+      "name": "2023 Highest Rated Documentaries by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2023-highest-rated-documentary-films/",
+      "name": "2023 Highest Rated Documentary Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2023-highest-rated-dramatic-films/",
+      "name": "2023 Highest Rated Dramatic Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2023-highest-rated-fantasy-films/",
+      "name": "2023 Highest Rated Fantasy Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2023-highest-rated-films-by-women-directors/",
+      "name": "2023 Highest Rated Films by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2023-highest-rated-horror-films/",
+      "name": "2023 Highest Rated Horror Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2023-highest-rated-narrative-directorial/",
+      "name": "2023 Highest Rated Narrative Directorial Debuts",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2023-highest-rated-romance-films/",
+      "name": "2023 Highest Rated Romance Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2023-highest-rated-sci-fi-films/",
+      "name": "2023 Highest Rated Sci-Fi Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2024-highest-rated-action-adventure-films/",
+      "name": "2024 Highest Rated Action / Adventure Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2024-highest-rated-animated-films/",
+      "name": "2024 Highest Rated Animated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/filmlist:53459064/",
+      "name": "2024 Highest Rated Comedy Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2024-highest-rated-concert-films/",
+      "name": "2024 Highest Rated Concert Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2024-highest-rated-directorial-debuts/",
+      "name": "2024 Highest Rated Directorial Debuts",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/filmlist:55223304/",
+      "name": "2024 Highest Rated Directorial Debuts by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/filmlist:53458317/",
+      "name": "2024 Highest Rated Documentaries by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2024-highest-rated-documentary-films/",
+      "name": "2024 Highest Rated Documentary Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2024-highest-rated-dramatic-films/",
+      "name": "2024 Highest Rated Dramatic Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2024-highest-rated-films-by-women-directors/",
+      "name": "2024 Highest Rated Films by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2024-highest-rated-horror-films/",
+      "name": "2024 Highest Rated Horror Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2024-highest-rated-romance-films/",
+      "name": "2024 Highest Rated Romance Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2024-highest-rated-sci-fi-films/",
+      "name": "2024 Highest Rated Sci-Fi Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2025-highest-rated-action-adventure-films/",
+      "name": "2025 Highest Rated Action / Adventure Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2025-highest-rated-animated-films/",
+      "name": "2025 Highest Rated Animated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2025-highest-rated-comedy-films/",
+      "name": "2025 Highest Rated Comedy Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2025-highest-rated-concert-films/",
+      "name": "2025 Highest Rated Concert Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2025-highest-rated-directorial-debuts/",
+      "name": "2025 Highest Rated Directorial Debuts",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2025-highest-rated-directorial-debuts-by/",
+      "name": "2025 Highest Rated Directorial Debuts by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2025-highest-rated-documentaries-by-women/",
+      "name": "2025 Highest Rated Documentaries by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2025-highest-rated-documentary-films/",
+      "name": "2025 Highest Rated Documentary Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2025-highest-rated-dramatic-films/",
+      "name": "2025 Highest Rated Dramatic Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2025-highest-rated-films-by-women-directors/",
+      "name": "2025 Highest Rated Films by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2025-highest-rated-horror-films/",
+      "name": "2025 Highest Rated Horror Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2025-highest-rated-romance-films/",
+      "name": "2025 Highest Rated Romance Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2025-highest-rated-sci-fi-films/",
+      "name": "2025 Highest Rated Sci-Fi Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/2025-highest-rated-thriller-films/",
+      "name": "2025 Highest Rated Thriller Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/halfway-2024-the-top-25-highest-rated-films/",
+      "name": "Halfway 2024: The Top 25 Highest Rated Films (as of 30 June)",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/halfway-2025-the-top-25-highest-rated-films/",
+      "name": "Halfway 2025: The Top 25 Highest Rated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/letterboxds-top-500-films/",
+      "name": "Letterboxd's Top 500 Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/midway-2020s-highest-rated-films/",
+      "name": "Midway 2020s—Highest Rated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/midway-2020s-top-directorial-debuts/",
+      "name": "Midway 2020s—Top Directorial Debuts",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/midway-2020s-top-documentary-films/",
+      "name": "Midway 2020s—Top Documentary Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/midway-2020s-top-films-by-women-directors/",
+      "name": "Midway 2020s—Top Films by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/most-obsessively-rewatched-horror-films-as/",
+      "name": "Most Obsessively Rewatched Horror Films—as of 2023",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/most-obsessively-rewatched-underseen-horror/",
+      "name": "Most Obsessively Rewatched Underseen Horror Films—as of 2023",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-most-divisive-films-he-him-1/",
+      "name": "The 2010s—Most Divisive Films (“He/Him”)",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-most-divisive-films-she-her-1/",
+      "name": "The 2010s—Most Divisive Films (“She/Her”)",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-most-divisive-films-ze-xe-1/",
+      "name": "The 2010s—Most Divisive Films (“Ze”, “Xe”)",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-most-divisive-films-20/",
+      "name": "The 2010s—Most Divisive Films 2.0",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-most-obsessively-rewatched-films/",
+      "name": "The 2010s—Most Obsessively Rewatched Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-most-obsessively-rewatched-films-3/",
+      "name": "The 2010s—Most Obsessively Rewatched Films (“He/Him”)",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-most-obsessively-rewatched-films-2/",
+      "name": "The 2010s—Most Obsessively Rewatched Films (“She/Her”)",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-most-obsessively-rewatched-films-1/",
+      "name": "The 2010s—Most Obsessively Rewatched Films (“Ze”,“Xe”)",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-most-obsessively-rewatched-paddington/",
+      "name": "The 2010s—Most Obsessively Rewatched Paddington Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-top-250-narrative-features/",
+      "name": "The 2010s—Top 250 Narrative Features",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-top-action-adventure-films/",
+      "name": "The 2010s—Top Action/Adventure Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-top-animated-films/",
+      "name": "The 2010s—Top Animated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-top-comedy-films/",
+      "name": "The 2010s—Top Comedy Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-top-comic-manga-adaptations/",
+      "name": "The 2010s—Top Comic/Manga Adaptations",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-top-directorial-debuts/",
+      "name": "The 2010s—Top Directorial Debuts",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-top-directors/",
+      "name": "The 2010s—Top Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-top-documentary-non-fiction-films/",
+      "name": "The 2010s—Top Documentary & Non-Fiction Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-top-horror-films/",
+      "name": "The 2010s—Top Horror Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-top-international-films/",
+      "name": "The 2010s—Top International Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-top-romance-films/",
+      "name": "The 2010s—Top Romance Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-top-sci-fi-films/",
+      "name": "The 2010s—Top Sci-Fi Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-top-war-films/",
+      "name": "The 2010s—Top War Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/the-2010s-top-women-directed-feature-films/",
+      "name": "The 2010s—Top Women-Directed Feature Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-1000-horror-films-on-halloween-2020/",
+      "name": "Top 1,000 Horror Films on Halloween 2020",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-1000-horror-films-on-halloween-2021/",
+      "name": "Top 1,000 Horror Films on Halloween 2021",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-1000-horror-films-on-halloween-2022/",
+      "name": "Top 1,000 Horror Films on Halloween 2022",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-1000-horror-films-on-halloween-2023/",
+      "name": "Top 1,000 Horror Films on Halloween 2023",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-1000-horror-films-on-halloween-2024/",
+      "name": "Top 1,000 Horror Films on Halloween 2024",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-1000-horror-films-on-halloween-2025/",
+      "name": "Top 1,000 Horror Films on Halloween 2025",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-anime-films/",
+      "name": "Top 100 Anime Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-argentinian-films/",
+      "name": "Top 100 Argentinian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-australian-films/",
+      "name": "Top 100 Australian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-british-films/",
+      "name": "Top 100 British Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-canadian-films/",
+      "name": "Top 100 Canadian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-concert-films/",
+      "name": "Top 100 Concert Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-czech-films/",
+      "name": "Top 100 Czech Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-danish-films/",
+      "name": "Top 100 Danish Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-dutch-films/",
+      "name": "Top 100 Dutch Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-egyptian-films/",
+      "name": "Top 100 Egyptian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-fastest-films-to-one-million-watched/",
+      "name": "Top 100 Fastest Films to One Million Watched",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-filipino-films/",
+      "name": "Top 100 Filipino Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-film-noir-films/",
+      "name": "Top 100 Film Noir Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-films-by-asian-women-directors/",
+      "name": "Top 100 Films by Asian Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-films-by-trans-directors/",
+      "name": "Top 100 Films by Trans Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-films-of-the-1920s/",
+      "name": "Top 100 Films of the 1920s",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-french-films/",
+      "name": "Top 100 French Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-german-films/",
+      "name": "Top 100 German Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-hungarian-films/",
+      "name": "Top 100 Hungarian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-indian-films/",
+      "name": "Top 100 Indian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-indonesian-films/",
+      "name": "Top 100 Indonesian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-iranian-films/",
+      "name": "Top 100 Iranian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-italian-films/",
+      "name": "Top 100 Italian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-japanese-films/",
+      "name": "Top 100 Japanese Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-live-action-fantasy-films/",
+      "name": "Top 100 Live-Action Fantasy Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-polish-films/",
+      "name": "Top 100 Polish Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-popular-films-by-women-directors/",
+      "name": "Top 100 Popular Films by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-pro-shot-theatre-films/",
+      "name": "Top 100 Pro-Shot Theatre Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-romanian-films/",
+      "name": "Top 100 Romanian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-samurai-films/",
+      "name": "Top 100 Samurai Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-sony-pictures-films-as-of-2024/",
+      "name": "Top 100 Sony Pictures Films—as of 2024",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-south-korean-films/",
+      "name": "Top 100 South Korean Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-spanish-films/",
+      "name": "Top 100 Spanish Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-sports-films/",
+      "name": "Top 100 Sports Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-spy-films/",
+      "name": "Top 100 Spy Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-sub-saharan-african-films/",
+      "name": "Top 100 Sub-Saharan African Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-swedish-films/",
+      "name": "Top 100 Swedish Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-taiwanese-films/",
+      "name": "Top 100 Taiwanese Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-underseen-films/",
+      "name": "Top 100 Underseen Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-western-films/",
+      "name": "Top 100 Western Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-100-wuxia-films/",
+      "name": "Top 100 Wuxia Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-25-horror-films-halloween-2017/",
+      "name": "Top 25 Horror Films—Hallowe’en 2017",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-25-underseen-films-of-2026/",
+      "name": "Top 25 Underseen Films of 2026",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-action-films/",
+      "name": "Top 250 Action Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-animated-films/",
+      "name": "Top 250 Animated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-biographical-films/",
+      "name": "Top 250 Biographical Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-brazilian-films/",
+      "name": "Top 250 Brazilian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-crime-films/",
+      "name": "Top 250 Crime Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-documentary-films/",
+      "name": "Top 250 Documentary Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-films-above-150-minutes-in-runtime/",
+      "name": "Top 250 Films Above 150 Minutes in Runtime",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-films-below-100-minutes-in-runtime/",
+      "name": "Top 250 Films Below 100 Minutes in Runtime",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-films-by-black-directors/",
+      "name": "Top 250 Films by Black Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-films-by-heart-rate/",
+      "name": "Top 250 Films by Heart Rate",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-films-by-queer-directors/",
+      "name": "Top 250 Films by Queer Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-films-by-women-directors/",
+      "name": "Top 250 Films by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-films-of-the-1930s/",
+      "name": "Top 250 Films of the 1930s",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-films-of-the-1940s/",
+      "name": "Top 250 Films of the 1940s",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-films-of-the-1950s/",
+      "name": "Top 250 Films of the 1950s",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-films-of-the-1960s/",
+      "name": "Top 250 Films of the 1960s",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-films-of-the-1970s/",
+      "name": "Top 250 Films of the 1970s",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-films-of-the-1980s/",
+      "name": "Top 250 Films of the 1980s",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-films-of-the-1990s/",
+      "name": "Top 250 Films of the 1990s",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-films-of-the-2000s/",
+      "name": "Top 250 Films of the 2000s",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-films-of-the-2010s/",
+      "name": "Top 250 Films of the 2010s",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-films-of-the-2020s/",
+      "name": "Top 250 Films of the 2020s",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-global-south-films/",
+      "name": "Top 250 Global South Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-horror-films/",
+      "name": "Top 250 Horror Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-latin-american-films/",
+      "name": "Top 250 Latin American Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-mexican-films/",
+      "name": "Top 250 Mexican Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-musical-films/",
+      "name": "Top 250 Musical Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-mystery-films/",
+      "name": "Top 250 Mystery Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-romantic-comedy-films/",
+      "name": "Top 250 Romantic Comedy Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-science-fiction-films/",
+      "name": "Top 250 Science Fiction Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-250-war-films/",
+      "name": "Top 250 War Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-adult-films/",
+      "name": "Top 50 Adult Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-animated-films-by-women-directors/",
+      "name": "Top 50 Animated Films by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-armenian-films/",
+      "name": "Top 50 Armenian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-austrian-films/",
+      "name": "Top 50 Austrian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-chilean-documentary-films/",
+      "name": "Top 50 Chilean Documentary Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-chilean-films/",
+      "name": "Top 50 Chilean Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-estonian-films/",
+      "name": "Top 50 Estonian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-films-of-the-1910s/",
+      "name": "Top 50 Films of the 1910s",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-films-on-letterboxd-video-store/",
+      "name": "Top 50 Films on Letterboxd Video Store",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-finnish-films/",
+      "name": "Top 50 Finnish Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-georgian-films/",
+      "name": "Top 50 Georgian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-heroic-bloodshed-films/",
+      "name": "Top 50 Heroic Bloodshed Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-horror-films-by-women-directors/",
+      "name": "Top 50 Horror Films by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-icelandic-films/",
+      "name": "Top 50 Icelandic Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-latvian-films/",
+      "name": "Top 50 Latvian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-lithuanian-films/",
+      "name": "Top 50 Lithuanian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-moroccan-films/",
+      "name": "Top 50 Moroccan Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-new-zealand-films/",
+      "name": "Top 50 New Zealand Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-peruvian-films/",
+      "name": "Top 50 Peruvian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-serbian-films/",
+      "name": "Top 50 Serbian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-thai-films/",
+      "name": "Top 50 Thai Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-ukrainian-films/",
+      "name": "Top 50 Ukrainian Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-underseen-animated-films/",
+      "name": "Top 50 Underseen Animated Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-underseen-films-by-black-directors/",
+      "name": "Top 50 Underseen Films by Black Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-underseen-films-by-women-directors/",
+      "name": "Top 50 Underseen Films by Women Directors",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-underseen-horror-films/",
+      "name": "Top 50 Underseen Horror Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-underseen-science-fiction-films/",
+      "name": "Top 50 Underseen Science Fiction Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-uruguayan-films/",
+      "name": "Top 50 Uruguayan Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-vietnamese-films/",
+      "name": "Top 50 Vietnamese Films",
+      "type": "letterboxd"
+    },
+    {
+      "url": "https://letterboxd.com/official/list/top-50-yugoslavian-films/",
+      "name": "Top 50 Yugoslavian Films",
+      "type": "letterboxd"
+    }
+  ]
+}
